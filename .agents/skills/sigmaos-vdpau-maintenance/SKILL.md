@@ -1,6 +1,6 @@
 ---
 name: sigmaos-vdpau-maintenance
-description: Maintain SigmaOS-vdpau (system): VDPAU
+description: "Maintain SigmaOS-vdpau (system): VDPAU"
 ---
 
 # SigmaOS-vdpau Maintenance & Parity Skill
