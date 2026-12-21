@@ -3,7 +3,7 @@ name = "SigmaOS-vdpau"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "VDPAU"
+description = "VDPAU driver registry, wrapper config, backend dispatch"
 upstream = []
 
 [contract]
