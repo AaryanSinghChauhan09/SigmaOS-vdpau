@@ -7,7 +7,7 @@ description = "VDPAU driver registry, wrapper config, backend dispatch"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-vdpau"]
 depends_on = []
 
 [maturity]
