@@ -1,6 +1,6 @@
 # SigmaOS-vdpau
 
-- **Description:** VDPAU
+- **Description:** VDPAU driver registry, wrapper config, backend dispatch
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~334 non-empty LOC
 - **Tests:** `tests/` present
