@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** VDPAU
+- **Description:** VDPAU driver registry, wrapper config, backend dispatch
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-vdpau` · Version `0.1.0` · Kind `multimedia` · Category `Multimedia`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
