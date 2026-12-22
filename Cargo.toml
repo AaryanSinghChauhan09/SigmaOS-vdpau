@@ -3,7 +3,7 @@ name = "SigmaOS-vdpau"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS vdpau component - multimedia"
+description = "VDPAU driver registry, wrapper config, backend dispatch"
 
 [lib]
 name = "vdpau"
