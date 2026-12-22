@@ -4,7 +4,7 @@ VDPAU
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-vdpau`
 - **Maturity:** Implemented
 - **Language:** rust
 
